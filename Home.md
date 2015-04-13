@@ -1,5 +1,5 @@
-# Welcome to the Slacker wiki!
+# Welcome to the TeamWords wiki!
 
 ## Releases
 
-Release versions can be downloaded [here](https://github.com/MiT-Ufa/Slacker/releases) or [here](slacker.mit-ufa.com)
+Release versions can be downloaded [here](https://github.com/MiT-Ufa/Slacker/releases)
